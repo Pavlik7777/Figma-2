@@ -1,0 +1,502 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: #004449;
+    width: 100%;
+}
+ul{
+    width: 95%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: smaller;
+    height: 55px;
+}
+ul .AA {
+    color: green;
+}
+ul .BB {
+    color: white;
+}
+.less{
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+}
+.less{
+    width: 85%;;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: x-large;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    margin-top: 250px;
+}
+.mogo{
+    width: 82.5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: chocolate;
+    font-size: x-large;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+.meet{
+    width: 78.5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    font-size: large;
+}
+.get{
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 40px;
+    font-size: x-small;
+    margin-left: 615px;
+    background-color: #0BFF80;
+    margin-top: 20px;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    margin-bottom: 300px;
+}
+.strelka{
+    width: 20px;
+    height: 15px;
+    margin-left: 5px;
+}
+.as{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    width: 20%;
+    margin-left: 388px;
+}
+.photos{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    height: 125px;
+}
+.asd{
+    width: 5%;
+}
+.xolm_container{
+    background-image: url(здания2.png);
+}
+.TM{
+    margin-bottom: 12px;
+    font-size: xx-small;
+}
+.pig{
+    color: #004449;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 96%;
+    height: 220px;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+.thee{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 94%;
+    height: 180px;
+}
+.sam{
+    margin-top: 30px;
+}
+.bin{
+    margin-top: 45px;
+}
+.blo{
+    margin-top: 45px;
+}
+.all{
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    justify-content: space-evenly;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    p1{
+        color: #004449;
+        position: absolute;
+        margin-right: 1135px;
+        margin-top: 50px;
+        font-size: 18px;
+    }
+    h2{
+        display: flex;
+        justify-content: center; 
+    }
+    h7{
+        color: #004449;
+        margin-top: 50px;
+        font-size: 18px;
+        position: absolute;
+    }
+    h8{
+        color: #004449;
+        margin-top: 50px;
+        font-size: 18px;
+        margin-left: 1135px;
+        position: absolute;
+    }
+}
+.bool{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    width: 95%;
+    margin-top: 185px;
+    height: 400px;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    h1{
+        color: #004449;
+        position: absolute;
+        margin-left: 675px;
+        margin-top: 60px;
+        width: 58%;
+        font-size: 40px;
+    }
+    p3{
+        color: #007A83;
+    }
+    p{
+        color: #004449;
+        position: absolute;
+        margin-top: 150px;
+        margin-left: 10px;
+    }
+    p9{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width:90%;
+    }
+    .blue{
+        color: white;
+        background-color: blue;
+        position: absolute;
+        border-radius: 48px;
+        margin-top: 300px;
+        font-family: "Lato", sans-serif;
+        font-weight: 100;
+        font-style: normal;
+        height: 100px;
+        width: 140px;
+        line-height: 1.5;
+    }
+}
+
+.sell_container{
+    background-color: #FFFEF0;
+}
+.real{
+    color: #004449;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    width: 94%;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    h1{
+        font-size: 40px;
+        margin-top: 160px;
+    }
+    a{
+        background-color: #D7FFC2;
+    }
+}
+.price{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.return{
+    background-color: #004449;
+    border-radius: 38px;
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    margin-right: 1030px;
+}
+.pravo{
+    border-radius: 38px;
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    margin-left: 1060px;
+    background-color: #004449;
+}
+.ram{
+    display: flex;
+    justify-content: space-evenly;
+    width: 75%;
+    position: absolute;
+    margin-top: 320px;
+}
+.espres{
+    color: #004449;
+    display: flex;
+    justify-content:space-evenly;
+    position: absolute;
+    width: 78%;
+    margin-top: 315px;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    p1{
+        font-size: small;
+        margin-bottom: 105px;
+        position: absolute;
+    }
+    p2{
+        font-size: small;
+        margin-bottom: 105px;
+        position: absolute;
+    }
+    p3{
+        font-size: small;
+        margin-bottom: 105px;
+        position: absolute;
+    }
+    p4{
+        font-size: small;
+        margin-bottom: 105px;
+        position: absolute;
+    }
+    p5{
+        font-size: small;
+        margin-bottom: 105px;
+        position: absolute;
+    }
+}
+.bobo{
+    display: flex;
+    justify-content: space-evenly;
+    width: 73%;
+    margin-left: 250px;
+    margin-top: 20px;
+    color: #004449;
+}
+.info{
+    display: flex;
+    justify-content: space-evenly;
+    width: 72%;
+    margin-left: 255px;
+    font-size: 25px;
+    color: #004449;
+    height: 200px;
+}
+.gore_container{
+    background-image: url(Фон\ море.png);
+}
+.top{
+    color: #004449;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 25px;
+    height: 250px;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    a1{
+        background-color: #D7FFC2;
+    }
+}
+.golova{
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    margin-left: 770px;
+    margin-top: 80px;
+}
+.potok{
+    margin-top: 200px;
+    display: flex;
+    justify-content: space-evenly;
+    width: 65%;
+    margin-left: 310px;
+}
+.tutu{
+    display: flex;
+    justify-content: space-evenly;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    p1{
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        margin-left: 440px;
+        width: 50%;
+        margin-top: 50px;
+    }
+    a1{
+        position: absolute;
+        margin-top: 220px;
+        margin-right: 150px;
+    }
+    a2{
+        position: absolute;
+        margin-top: 220px;
+        margin-right: 75px;
+    }
+    a3{
+        position: absolute;
+        margin-top: 360px;
+        margin-right: 75px;
+    }
+    p2{
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        margin-left: 1140px;
+        width: 50%;
+        margin-top: 50px;
+    }
+    p3{
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 1900px;
+        width: 50%;
+        margin-top: 50px;
+    }
+}
+.golem{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-left: 860px;
+    width: 11%;
+    height: 200px;
+}
+.battle{
+    border-radius: 38px;
+    height: 40px;
+    width: 40px;
+    background-color: #004449;
+}
+.battle2{
+    border-radius: 38px;
+    height: 40px;
+    width: 40px;
+    background-color: #004449;
+}
+.cat_container{
+    background-color: #FFFEF0;
+}
+.godjo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 800px;
+}
+.gargar{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 60%;
+    height: 450px;
+    margin-left: 60px;
+}
+.girl{
+    position: absolute;
+    margin-bottom: 300px;
+    margin-right: 840px;
+}
+.niva{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    p1{
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        margin-top: 600px;
+        font-size: 45px;
+        color: #004449;
+    }
+    p2{
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        margin-top: 760px;
+        font-size: 25px;
+        color: #004449;
+    }
+    button{
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 1060px;
+        height: 100px;
+        width: 140px;
+        background-color: #483CFF;
+        border-radius: 50px;
+        color: white;
+        line-height: 1.5;
+    }
+}
+footer{
+    width: 100%;
+    height: 575px;
+    background-color: #004449;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: space-between;
+}
+.bawl_container{
+    padding: 50px 25px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    line-height: 2.5;
+    color: #FFFEF0;
+}
+.in{
+    margin-top: 50px;
+}
+.coc{
+    background-color: #FFFEF0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #004449;
+}
